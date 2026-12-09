@@ -5,7 +5,7 @@ Writes one joke line about being lazy to /output/entry.txt.
 
 import os
 
-LINE = "I'm not lazy: I'm a phone at 2% battery - fully capable, just choosing very carefully which notifications deserve the last of me."
+LINE = "I'm not lazy: I'm a phone at 2% battery - fully capable, just rationing myself to only the notifications that truly deserve me."
 
 
 def main() -> None:
